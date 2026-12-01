@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BankReach AI — Banking Campaign Prediction &amp; Prioritization</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="appShell" class="app-shell">
+    <!-- Light-grey Left Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-mark">BR</div>
+        <div>
+          <strong>BankReach AI</strong>
+          <div class="sidebar-sub" id="sidebarRoleLabel">Data Analyst</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav" aria-label="Stakeholder navigation"></nav>
+
+      <div class="sidebar-footer">
+        <div class="user-chip">
+          <strong id="sidebarUserName">Loading workspace...</strong>
+          <span id="sidebarUserEmail" class="muted small">Initializing</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn mobile-only" id="menuToggleBtn" aria-label="Toggle navigation">&#9776;</button>
+          <div>
+            <div class="topbar-title" id="topbarTitle">Analytics Dashboard</div>
+            <div class="topbar-desc muted small" id="topbarDesc">Campaign response prediction and contact prioritization</div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <label class="switcher-label" for="stakeholderSwitcher">
+            <span class="muted small">Workspace</span>
+            <select id="stakeholderSwitcher" aria-label="Switch stakeholder workspace">
+              <option value="Data Analyst">Data Analyst</option>
+              <option value="System Administrator">System Administrator</option>
+              <option value="Call Agent">Call Agent</option>
+            </select>
+          </label>
+          <span id="demoModeBadge" class="demo-pill hidden" title="Local academic demonstration mode. Production requires authentication.">Demo Mode</span>
+          <span id="appHealthPill" class="health-pill">Checking API...</span>
+        </div>
+      </header>
+
+      <main class="content-area" id="viewContainer">
+        <div class="card muted">Loading Data Analyst workspace...</div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div id="modalDialog" class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modalTitle">Details</h3>
+        <button type="button" class="icon-btn" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
